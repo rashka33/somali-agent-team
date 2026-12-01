@@ -1,0 +1,54 @@
+# MausBot team configuration — Somali Agent Team defaults
+# OPTIONAL / ADVANCED PATH — MausBot is not required by this kit.
+# This is the zero-customization config the setup script installs
+# when the MausBot target is chosen. Memory and learning loop are ON.
+
+team:
+  name: "My Team"            # setup replaces this with your team name
+  language: "so"             # "so" (Somali) or "en" (English)
+  owner: ""                  # setup fills in your name
+
+provider:
+  name: ""                   # claude | chatgpt | gemini — fill in yours
+  connection: "signin"       # whatever MausBot itself supports — see its docs;
+                             # a chat subscription is not an API key
+
+# The roster — all nine roles active by default in this pack.
+# Turning a role off is allowed; turning one off silently is not:
+# the Coordinator announces any roster change in the team doc.
+agents:
+  coordinator: { active: true,  file: "agents/coordinator.md" }
+  builder:     { active: true,  file: "agents/builder.md" }
+  reviewer:    { active: true,  file: "agents/reviewer.md" }
+  researcher:  { active: true,  file: "agents/researcher.md" }
+  scribe:      { active: true,  file: "agents/scribe.md" }
+  scout:       { active: true,  file: "agents/scout.md" }
+  banker:      { active: true,  file: "agents/banker.md" }
+  guard:       { active: true,  file: "agents/guard.md" }
+  mentor:      { active: true,  file: "agents/mentor.md" }
+
+memory:
+  enabled: true
+  root: "memory/"            # MEMORY.md, daily/, people/, goals/
+  read_on_start: true        # agents read memory before real work
+  write_daily_log: true      # decisions + results written the same day
+
+learning:
+  enabled: true
+  lessons_log: "learning/lessons-learned.md"
+  weekly_review: true        # the ritual in learning/weekly-review.md
+  promote_after_repeats: 2   # a lesson seen twice becomes an AGENTS.md rule
+
+safety:
+  guard_review_outward_actions: true   # sends, posts, spends, deletes
+  require_owner_approval: [send, post, spend, delete, share_private]
+  reviewer_gate_before_owner: true     # nothing reaches the owner unchecked
+
+research:
+  fact_check_pass: true      # second independent source for central claims
+
+channels:
+  # Where the team talks. The team doc is the record of truth;
+  # the chat channel is the doorbell. See bridge-protocol.md.
+  chat: ""                   # e.g. your Slack/WhatsApp/Telegram channel link
+  team_doc: ""               # link to the shared team document

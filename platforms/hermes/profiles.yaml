@@ -1,0 +1,79 @@
+# Hermes profile configuration — Somali Agent Team defaults
+# OPTIONAL / ADVANCED PATH — Hermes is not required by this kit.
+# Each roster role maps to one Hermes-style profile.
+# The setup script installs this as the starting configuration
+# when the Hermes target is chosen.
+
+gateway:
+  # The gateway is the doorway your messages arrive through
+  # (chat app, voice, or local UI). Keep it on your own machine
+  # or your own server — never a stranger's.
+  bind: "local"              # local | server (your own)
+  require_owner_auth: true   # only the owner's accounts may give orders
+
+memory:
+  enabled: true
+  root: "memory/"
+  read_on_start: true
+  write_daily_log: true
+
+learning:
+  enabled: true
+  lessons_log: "learning/lessons-learned.md"
+  weekly_review: true
+  promote_after_repeats: 2
+
+# The roster — all nine profiles active by default in this pack.
+profiles:
+  coordinator:
+    active: true
+    instructions: "agents/coordinator.md"
+    role: "Single point of contact. Plans, assigns, reports."
+    may_use: [builder, reviewer, researcher, scribe, scout, banker, guard]
+  builder:
+    active: true
+    instructions: "agents/builder.md"
+    role: "Makes things: code, pages, documents, automations."
+    may_use: []
+  reviewer:
+    active: true
+    instructions: "agents/reviewer.md"
+    role: "Checks everything before it reaches the owner."
+    may_use: [researcher]
+  researcher:
+    active: true
+    instructions: "agents/researcher.md"
+    role: "Finds out what is true; runs the fact-check pass."
+    may_use: []
+  scribe:
+    active: true
+    instructions: "agents/scribe.md"
+    role: "Writes posts, scripts, letters, listings."
+    may_use: [researcher]
+  scout:
+    active: true
+    instructions: "agents/scout.md"
+    role: "Watches prices, deadlines, openings. Reports changes only."
+    may_use: []
+  banker:
+    active: true
+    instructions: "agents/banker.md"
+    role: "Keeps the money picture; never moves money."
+    may_use: []
+  guard:
+    active: true
+    instructions: "agents/guard.md"
+    role: "Vets outward actions; holds the permission list."
+    may_use: []
+    # The Guard profile is never delegated to another model or
+    # provider by another profile. Safety rules do not get outsourced.
+  mentor:
+    active: true
+    instructions: "agents/mentor.md"
+    role: "Teaches the owner to code and to use the team, at their level."
+    may_use: []
+
+safety:
+  guard_review_outward_actions: true
+  require_owner_approval: [send, post, spend, delete, share_private]
+  reviewer_gate_before_owner: true

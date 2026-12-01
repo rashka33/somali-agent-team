@@ -1,0 +1,46 @@
+english,somali,note
+agent,wakiil,An AI worker with a role; plural: wakiillo
+prompt,dalab-qoraal,The instruction you give an AI; also just 'dalab' in casual use
+memory,xusuus,The team's stored facts and files
+repository,repo,Kept as 'repo' in everyday Somali tech speech; a project's home on GitHub
+commit,commit,Kept as 'commit'; the act of saving a version — 'kaydin nooc' is descriptive only
+branch,laanta koodka,A separate line of work in a repo (git branch)
+merge,isku-dar,Combining two branches or changes
+clone,koobi-soo-dejin,Downloading a full copy of a repo
+push,diris,Sending your commits to the shared repo
+pull,soo-jiidid,Fetching the newest changes from the shared repo
+API,API,Kept as 'API'; a door programs use to talk to each other
+server,server,Kept as 'server'; a computer that answers other computers
+database,database,Kept as 'database'; organized stored data — 'keyd xog' is descriptive only
+deploy,daabac,Putting a finished thing live for people to use
+hosting,martigelin,Where a website lives so others can open it
+domain,domain,Kept as 'domain'; a site's address name (e.g. example.com)
+frontend,wejiga hore,The part of an app the user sees
+backend,dhabarka dambe,The hidden part of an app that does the work
+bug,khalad,A mistake in code; literally 'error'
+debug,sixin,Hunting and fixing a bug (debugging)
+error,fariin khalad,The message a program shows when something fails
+file,fayl,A single document or unit of data
+folder,fayl-weyn,A container of files; also 'gal' in everyday speech
+password,ereyga sirta ah,The secret word that opens an account
+account,akoon,A user's registered place on a service
+backup,koobi keyd ah,A spare copy kept for safety
+update,cusboonaysiin,A newer version or a refresh of facts
+version,nooc,One numbered state of a thing (v1 v2 ...)
+code,koodh,Instructions a computer follows; plural koodhadh
+programming,barnaamij-samayn,Writing code
+variable,doorsoome,A named box that holds a value in code
+function,function,Kept as 'function'; a reusable block of code
+loop,wareeg,Code that repeats until a condition ends it
+test,tijaabo,Checking that a thing works as claimed
+review,hubin,Checking finished work before it is accepted
+task,hawl,One unit of work with a done-condition
+goal,hadaf,A durable outcome the team works toward
+skill,xirfad,A reusable method an agent follows (a SKILL.md)
+team,koox,A group of agents working under one coordinator
+coordinator,iskuduwe,The agent who plans splits work and reports
+webpage,bog internet,One page on the web
+website,websayt,A whole site made of pages
+link,linki,A tappable address that opens something
+download,soo-dejin,Bringing a file to your device
+upload,gelin,Sending a file from your device somewhere
