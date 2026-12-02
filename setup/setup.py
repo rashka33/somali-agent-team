@@ -70,15 +70,6 @@ ROLE_DESCRIPTIONS = {  # for Claude Code subagent frontmatter
     "mentor": "Macallin, the teacher: teaches the owner to code and to use the team, in Somali or English, at the owner's level.",
 }
 
-FIRST_TASK = {
-    "en": ("Ask your Coordinator: \"Introduce my team. Read my MEMORY.md back to me, "
-           "then write today's first daily log entry.\" It always works, and it proves "
-           "memory, roles and reporting in one go."),
-    "so": ("Weydii Iskuduwahaaga: \"Kooxdayda i bar. MEMORY.md-gayga ii akhri, "
-           "kadibna qor qoraalka maanta ee ugu horreeya ee diiwaanka maalinlaha.\" "
-           "Mar walba way shaqaysaa, waxayna hal mar ku caddaynaysaa xusuusta, doorarka iyo warbixinta."),
-}
-
 WARNING = (
     "⚠️  WARNING / DIGNIIN: Your memory files hold personal facts about you and\n"
     "    other people. The .gitignore in your team folder keeps memory/ out of\n"
@@ -291,40 +282,40 @@ def main():
     if so:
         start = [f"# Bilow halkan — {name}",
                  "",
-                 f"Kooxdaadu waa diyaar: {len(roles)} door ({role_list}), xusuus shidan, wareeg barasho shidan.",
+                 f"Faylasha kooxda waa la sameeyay: {len(roles)} door ({role_list}), xusuus shidan, wareeg barasho shidan.",
                  "",
                  f"1. Ku xir qalabkaaga: fur `{guide}` oo raac tillaabooyinka.",
-                 f"2. Hawsha koowaad: {FIRST_TASK['so']}",
-                 "3. Hubi caafimaadka: `python3 setup/doctor.py` (repo-ga laga soo rakibay).",
+                 "2. Hubi rakibidda: `python3 setup/doctor.py` (ka socodsii galka xirmada; haddii aad dooratay gal kale, ku dar jidkiisa).",
+                 "3. Tijaabi hawsha koowaad: raac [tilmaamaha](docs/FIRST-MISSION.so.md). Hubinta rakibiddu ma tijaabiso AI-ga.",
                  "",
                  WARNING]
     else:
         start = [f"# Start here — {name}",
                  "",
-                 f"Your team is ready: {len(roles)} roles ({role_list}), memory ON, learning loop ON.",
+                 f"Team files generated: {len(roles)} roles ({role_list}), memory ON, learning loop ON.",
                  "",
                  f"1. Connect your tool: open `{guide}` and follow the steps.",
-                 f"2. First task: {FIRST_TASK['en']}",
-                 "3. Health check: `python3 setup/doctor.py` (from the repo you cloned).",
+                 "2. Check setup: `python3 setup/doctor.py` (from the starter kit folder; pass the team path if you used a custom folder).",
+                 "3. Run the [first mission](docs/FIRST-MISSION.md). The setup check does not run the AI.",
                  "",
                  WARNING]
     (team / "START-HERE.md").write_text("\n".join(start) + "\n", encoding="utf-8")
 
     print("\n" + "=" * 60)
     if so:
-        print(f"Waa dhammaatay, {name}! Kooxdaadu waxay ku jirtaa: {team}/")
-        print(f"{len(roles)} door way shaqaynayaan ({role_list}). Xusuustu WAY shidan tahay. Wareegga barashadu WAY shidan yahay.")
+        print(f"Faylasha kooxda waa la sameeyay, {name}: {team}/")
+        print(f"{len(roles)} door ayaa la habeeyey ({role_list}). Xusuustu WAY shidan tahay. Wareegga barashadu WAY shidan yahay.")
         print(f"\nTillaabooyinkaaga xiga:\n")
         print(f"A) Ku xir qalabkaaga — fur {guide} oo raac tillaabooyinka.")
-        print(f"B) Hawsha koowaad (mar walba way shaqaysaa): {FIRST_TASK['so']}")
-        print("C) Markaad diyaar tahay: missions/ ka dooro hawl, ama docs/FIRST-7-DAYS.so.md raac.")
+        print("B) Hubi rakibidda — python3 setup/doctor.py (ku dar jidka galka kooxda haddii aad beddeshay).")
+        print("C) Tijaabi hawsha koowaad — docs/FIRST-MISSION.so.md.")
     else:
-        print(f"Done, {name}! Your team is in: {team}/")
-        print(f"{len(roles)} roles are active ({role_list}). Memory is ON. The learning loop is ON.")
+        print(f"Team files generated, {name}: {team}/")
+        print(f"{len(roles)} roles configured ({role_list}). Memory is ON. The learning loop is ON.")
         print(f"\nYour next steps:\n")
         print(f"A) Connect your tool — open {guide} and follow the steps.")
-        print(f"B) First task (it always works): {FIRST_TASK['en']}")
-        print("C) When ready: pick a mission from missions/, or follow docs/FIRST-7-DAYS.md.")
+        print("B) Check setup — python3 setup/doctor.py (pass the team path if you used a custom folder).")
+        print("C) Run the first mission — docs/FIRST-MISSION.md.")
     print()
     print(WARNING)
     print("=" * 60)
