@@ -8,7 +8,8 @@ every FAIL prints the exact fix, in English and Somali.
     python3 setup/doctor.py              # checks ./my-team
     python3 setup/doctor.py my-team      # checks a folder you name
 
-Exit code 0 = healthy, 1 = something needs fixing.
+Exit code 0 = local setup passed, 1 = something needs fixing.
+Does not check sign-in or run an AI mission.
 Standard library only.
 """
 import json
@@ -65,7 +66,7 @@ def main():
         "Rakibidda mar kale socodsii: python3 setup/setup.py")
     if cfg is None:
         print("=" * 60)
-        print("RESULT / NATIIJO: FAIL — fix the config first / marka hore habaynta hagaaji")
+        print("RESULT / NATIIJO: FAIL — Setup failed / Rakibiddu way fashilantay")
         return 1
 
     target, roster = cfg["target"], cfg["roster"]
@@ -149,9 +150,11 @@ def main():
 
     print("=" * 60)
     if all(results):
-        print("RESULT / NATIIJO: PASS — your team is ready / kooxdaadu waa diyaar")
+        print("RESULT / NATIIJO: PASS — Setup passed / Rakibiddu way gudubtay")
+        print("First mission: not checked / Hawsha koowaad: lama hubin")
+        print("Run a live test / Tijaabi hawsha: docs/FIRST-MISSION.md / docs/FIRST-MISSION.so.md")
         return 0
-    print("RESULT / NATIIJO: FAIL — fix the lines above / hagaaji sadarrada kore")
+    print("RESULT / NATIIJO: FAIL — Setup failed / Rakibiddu way fashilantay")
     return 1
 
 

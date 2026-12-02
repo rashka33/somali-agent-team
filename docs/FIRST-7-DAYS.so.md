@@ -5,8 +5,8 @@ Hal guul oo yar maalin kasta. Maalinta 7 waxaad diri doontaa mashruuc dhab ah �
 ## Maalinta 1 — Kooxdaada baro
 
 - Rakibidda socodsii (`python3 setup/setup.py`) haddii aad kumbuyuutar haysato, ama tijaabada 60-ka ilbiriqsi ee `QUICKSTART_NO_CODE.so.md` haddii aadan haysan.
-- Socodsii `python3 setup/doctor.py` oo hagaaji wax kasta oo cas — dhaqtarku hagaajinta saxda ah ayuu kuu sheegayaa.
-- Hawsha koowaad, tan mar walba shaqaysa: *"Kooxdayda i bar. MEMORY.md-gayga ii akhri, kadibna qor qoraalka maanta ee ugu horreeya ee diiwaanka maalinlaha."*
+- Kumbuyuutarka ka socodsii `python3 setup/doctor.py` oo sax wixii khalad ah. Tani waxay hubisaa rakibidda, ma aha shaqada AI-ga.
+- Qalabkaaga AI ku tijaabi [hawsha koowaad](FIRST-MISSION.so.md). Eeg bogga dukaanka ee la kaydiyey iyo warbixinta Hubiyaha. Tijaabada taleefanka ee kore waa tusaale; ma tijaabiso qorista faylasha.
 - Laba sadar oo MEMORY.md ah ku buuxi xaqiiqooyin dhab ah oo adiga kugu saabsan. Kooxdaadu waxay u wanaagsan tahay sida xusuusteedu u wanaagsan tahay.
 
 ## Maalinta 2 — Wax yar dhis

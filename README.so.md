@@ -59,7 +59,10 @@ cd somali-agent-team
 python3 setup/setup.py
 ```
 
-Shan su'aalood: qalabkaaga, luuqaddaada, Lite ama Full, magacaaga, ujeeddadaada. Waxay dhistaa faylka kooxdaada iyadoo xusuusta iyo wareegga barashadu SHIDAN yihiin, waxay daabacdaa tillaabooyinkaaga xiga iyo hawshaada koowaad — mid mar walba shaqaysa — `python3 setup/doctor.py`-na wuxuu caddeeyaa rakibiddu inay caafimaad qabto.
+Shan su'aalood: qalabkaaga, luuqaddaada, Lite ama Full, magacaaga iyo ujeeddadaada. Rakibuhu wuxuu abuuraa galka kooxda oo habaynta xusuusta iyo wareegga barashadu shidan yihiin.
+
+1. **Rakibiddu way gudubtay:** ka socodsii `python3 setup/doctor.py` galka xirmada bilowga. Wuxuu hubiyaa faylasha iyo habaynta; ma tijaabiyo gelitaanka akoonka ama shaqada AI-ga.
+2. **Hawsha koowaad way gudubtay:** qalabkaaga AI ku fur galka kooxda, kadibna raac [hawsha koowaad](docs/FIRST-MISSION.so.md). Xaqiiji bogga dukaanka ee Soomaaliga lagu kaydiyey iyo waxa Hubiyuhu eegay ka hor intaadan odhan hawshu way gudubtay.
 
 **Taleefan keliya:** fur `docs/QUICKSTART_NO_CODE.so.md` — tijaabo 60 ilbiriqsi ah oo fikradda kooxda, kadibna xirmooyinka taleefanka oo buuxa oo ku jira `community-mode/`.
 

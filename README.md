@@ -59,7 +59,10 @@ cd somali-agent-team
 python3 setup/setup.py
 ```
 
-Five questions: your tool, your language, Lite or Full, your name, your purpose. It builds your team folder with memory and the learning loop ON, prints your next steps and your first task — one that always works — and `python3 setup/doctor.py` proves the install is healthy.
+Five questions: your tool, your language, Lite or Full, your name, your purpose. The installer generates your team folder with memory and the learning loop enabled in its configuration.
+
+1. **Setup passed:** run `python3 setup/doctor.py` from the starter kit folder. It checks the local files and configuration, not sign-in or AI execution.
+2. **First mission passed:** open your team folder in your AI tool and follow the [first mission](docs/FIRST-MISSION.md). Verify the saved Somali shop page and the Reviewer’s checks before calling the mission a pass.
 
 **On a phone only:** open `docs/QUICKSTART_NO_CODE.md` — a 60-second test of the team idea, then the full phone packs in `community-mode/`.
 

@@ -5,8 +5,8 @@ One small win a day. By day 7 you will have shipped a real project — that, not
 ## Day 1 — Meet your team
 
 - Run the setup (`python3 setup/setup.py`) if you have a computer, or the 60-second test in `QUICKSTART_NO_CODE.md` if you don't.
-- Run `python3 setup/doctor.py` and fix anything red — the doctor tells you the exact fix.
-- First task, the one that always works: *"Introduce my team. Read my MEMORY.md back to me, then write today's first daily log entry."*
+- On a computer, run `python3 setup/doctor.py` and fix any failures. This checks setup, not the AI.
+- In your connected AI tool, run the [first mission](FIRST-MISSION.md). Check the saved shop page and the Reviewer’s report. On a phone, the no-install test above is a walkthrough, not a live file-writing test.
 - Fill two lines of MEMORY.md with real facts about you. Your team is only as good as its memory.
 
 ## Day 2 — Build something small

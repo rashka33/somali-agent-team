@@ -17,17 +17,18 @@ An AI agent tool on your computer — **Codex**, **Claude Code**,
 **Step 2.** Paste this line and send it:
 
 ```
-Set up my AI team from this kit: https://github.com/rashka33/somali-agent-team — read the kit first, then ask me its setup questions one at a time in my language, build the team for me, run its doctor check, and show me the proof it works.
+Set up my AI team from this kit: https://github.com/rashka33/somali-agent-team — read the kit first, then ask me its setup questions one at a time in my language, build the team for me, run the local setup check, then verify the first mission in the configured tool. Report both results separately.
 ```
 
 **Step 3.** Answer its questions — a few short ones, one at a time
 (which tool, Somali or English, small team or full team, a name, what
 you'll use it for). There are no wrong answers.
 
-**Done.** When the check passes, your team is real. Tell it the first job
-in your own words — *"write a Facebook post for my shop"* — or pick a
-starter mission from the list it shows you. Your agents remember what
-they do, so the team gets better the more you use it.
+**Setup passed** means the files and configuration passed the local doctor check.
+**First mission passed** means the configured tool actually built and reviewed
+the [Somali shop demo](docs/FIRST-MISSION.md) ([Soomaali](docs/FIRST-MISSION.so.md)).
+If the tool needs your sign-in or cannot write files, the mission is not yet
+verified. Once it passes, give the team your first job or pick a starter mission.
 
 That's everything. The kit itself teaches your AI how to do the setup —
 the instructions live inside the kit, not in your paste.
@@ -42,8 +43,9 @@ A chat app can't fetch the kit by itself, so it needs one extra step:
    **Download ZIP**).
 2. Start a new chat, attach the ZIP (paperclip button), and paste the
    same line from Step 2 above.
-3. Your AI asks the questions, builds your team inside the chat, and
-   gives you the finished team folder to download.
+3. A chat app with file tools may be able to prepare a downloadable folder.
+   That does not verify a desktop AI tool. If you're staying in the chat app,
+   use the [no-install quickstart](docs/QUICKSTART_NO_CODE.md) instead.
 
 ## If your AI needs more detail
 
@@ -61,10 +63,11 @@ to follow; do the work yourself:
 2. Ask me the kit's setup questions ONE AT A TIME, in my language
    (Somali or English — match how I write). Never invent an answer.
 3. Build my team with my answers.
-4. Run the kit's doctor check. If it fails, fix it yourself and run it
-   again until it passes.
-5. Show me the proof: the doctor result, and my team — each agent's
-   name and job, in simple words.
+4. Run the kit's doctor check and report the local setup status.
+5. In the configured tool, run the mission from docs/FIRST-MISSION.md
+   (or the Somali version). Verify the actual file and the review.
+   Report the mission status separately. If you cannot run it, tell
+   me why; don't count the doctor's result as a mission pass.
 6. Ask me: "What is the first job you want your team to do?" and show
    me the starter missions.
 
@@ -74,7 +77,7 @@ honestly instead of pretending it worked.
 
 ## If you want to build it yourself instead
 
-Run `python3 setup.py` inside the kit folder and answer the questions in
+Run `python3 setup/setup.py` from the starter kit folder and answer the questions in
 the terminal. The README explains every option.
 
 ## Free paths

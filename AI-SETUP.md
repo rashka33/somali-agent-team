@@ -7,7 +7,7 @@ work.
 
 ## Your job, in order
 
-1. **Read first.** Read this repo's `README.md` and `setup.py` before
+1. **Read first.** Read this repo's `README.md` and `setup/setup.py` before
    you act. Follow them exactly. If anything in this file and the README
    disagree, the README wins.
 
@@ -37,23 +37,28 @@ work.
    offer options 1–3 instead — do not trap them on the advanced path.
 
 5. **Build.** Run the kit's setup with the person's answers (drive
-   `setup.py` non-interactively where the kit supports it, or generate
+   `setup/setup.py` non-interactively where the kit supports it, or generate
    the team folder exactly as the README describes). The team lands in
    `my-team/`. For MausBot/Hermes targets, finish the platform setup in
    `platforms/<tool>/SETUP-<tool>.md` as well.
 
-6. **Prove it.** Run `setup/doctor.py` against the built team. If it
-   fails, fix the problem yourself and run it again. Only report
-   success when the doctor passes.
+6. **Check setup.** Run `python3 setup/doctor.py` from the starter kit folder,
+   passing the generated team folder if it is not the default. Report
+   **Setup passed** only when the local checks pass. That does not test sign-in
+   or run the AI.
 
-7. **Report back, simply.** Show the person:
-   - the doctor's result (pass/fail, in their language),
-   - their team: each agent's name and what it does, in simple words,
-   - where the team folder lives.
+7. **Test one real mission.** In a fresh session of the configured tool,
+   with the generated team folder open, use [the first mission](docs/FIRST-MISSION.md)
+   (Somali: [hawsha koowaad](docs/FIRST-MISSION.so.md)). The setup session
+   must not create the demo file itself and count that as verification of a
+   different tool or workspace. If only the owner can open or sign in to the
+   configured tool, give them the mission link and report **First mission: not
+   checked**. If the mission runs, verify the saved file and the Reviewer’s
+   reported checks before saying **First mission passed**.
 
-8. **Offer the first job.** Ask: *"What is the first job you want your
-   team to do?"* and list the starter missions from `missions/` so they
-   can pick by number.
+8. **Report back, simply.** Give the two statuses separately in the owner’s
+   language, the team folder location, and the demo file or the exact
+   blocker. Once checked, offer a starter mission from `missions/`.
 
 ## Rules
 
@@ -68,7 +73,7 @@ work.
   and tell the person honestly what failed and what you tried.
 - Do not ask the person to run commands, edit files, or read docs —
   that's your job. The only things they should do are answer questions,
-  pick the first job, and sign in where only they can.
+  pick the first job, and open or sign in to the configured tool when only they can.
 - Sign-ins are always the person's: never ask for, see, or type their
   password, API key, or any sign-in code.
 - Do not spend money, create accounts in their name (other than the
